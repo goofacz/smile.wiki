@@ -2,6 +2,12 @@
 
 SMILe is developed on Linux platform, therefore it is considered the primary platform. However, it should be possible to run SMILe on other platforms supported by OMNET++ (Windows and macOS).
 
+**Table of Contents**
+
+* [[Installation on Linux|Installation#linux]]
+* [[VirtualBox image with pre-installed SMILe]]
+* [[Docker container with pre-installed SMILe]]
+
 ## Linux
 
 This section discusses installation on Ubutnu 18.04. If you run other Linux distribution some steps may be slightly different (e.g. depend on different package manager).
