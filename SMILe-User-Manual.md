@@ -1,1 +1,1 @@
-Welcome to SMILee Wiki!
+Welcome to SMILe Wiki!
